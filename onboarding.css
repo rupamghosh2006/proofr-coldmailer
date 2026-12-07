@@ -1,0 +1,35 @@
+.is-onboarding { background: #f7f9f5; }
+.is-onboarding aside, .is-onboarding header { display: none; }
+.is-onboarding main { margin: 0; width: 100%; }
+.is-onboarding #app { max-width: 1240px; padding: 0 48px 60px; }
+.onboarding { min-height: 100vh; }
+.onboarding-brand { padding-top: 30px; font: 800 19px Manrope, sans-serif; letter-spacing: -1px; color: #23312a; }
+.onboarding-brand span { font-size: 28px; color: #268a64; vertical-align: middle; margin-right: 6px; }
+.onboarding-progress { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 25px auto 0; color: #a3afa5; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+.onboarding-progress .current { color: #318365; }
+.progress-line { width: 72px; height: 1px; background: #d9e4da; }
+.onboarding-content { max-width: 580px; margin: 44px auto 0; text-align: center; }
+.onboarding-icon { width: 44px; height: 44px; display: grid; place-items: center; margin: 0 auto 18px; border-radius: 14px; background: #e4f2e7; color: #2b815e; font-size: 22px; }
+.onboarding h1 { font: 800 clamp(30px,4vw,42px)/1.18 Manrope,sans-serif; letter-spacing: -1.8px; color: #202c24; margin: 12px 0; }
+.onboarding-lead { color: #7a8a7e; font-size: 14px; line-height: 1.65; max-width: 470px; margin: 0 auto; }
+.upload-box { background: #fff; border: 1px solid #e3ebe3; border-radius: 16px; margin-top: 29px; padding: 30px 24px 24px; box-shadow: 0 10px 40px #253e2c0a; }
+.upload-icon { width: 48px; height: 48px; display: grid; place-items: center; margin: 0 auto 14px; background: #f0f7f0; border-radius: 50%; color: #318365; font-size: 23px; }
+.upload-box h2 { font: 800 17px Manrope,sans-serif; margin: 0 0 7px; color: #29382e; }
+.upload-box p { color: #8a998e; font-size: 13px; margin: 0 0 20px; }
+.upload-button { display: inline-flex; align-items: center; justify-content: center; gap: 24px; background: #287e5d; color: white; border-radius: 7px; padding: 13px 18px; cursor: pointer; font-size: 13px; font-weight: 700; margin: 0; }
+.upload-button:hover { background: #216b4f; }
+.upload-button:focus-within, .file-input:focus-visible + .upload-meta { outline: 2px solid #287e5d; outline-offset: 4px; }
+.file-input { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.upload-meta { font-size: 11px; color: #a3afa5; margin-top: 13px; }
+.upload-status { min-height: 0; color: #9b633e; font-size: 12px; line-height: 1.5; margin-top: 8px; }
+.privacy-note { display: flex; align-items: flex-start; text-align: left; justify-content: center; gap: 11px; font-size: 12px; color: #91a095; line-height: 1.6; margin: 23px auto 0; }
+.privacy-note span { font-size: 19px; color: #4b9872; line-height: 1; }
+.privacy-note strong { color: #61796a; }
+.manual-link { background: none; border: 0; color: #6c8173; cursor: pointer; font: 600 12px 'DM Sans',sans-serif; margin-top: 22px; }
+.review-content { max-width: 720px; margin: 55px auto 0; }
+.review-content .onboarding-lead { margin: 0; max-width: 580px; }
+.review-card { background: white; padding: 30px; border: 1px solid #e3ebe3; border-radius: 14px; margin-top: 25px; box-shadow: 0 10px 40px #253e2c0a; }
+.review-card .field { margin-bottom: 0; }
+.review-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; }
+.review-footnote { color: #91a095; font-size: 12px; text-align: center; margin-top: 18px; }
+@media(max-width:760px) { .is-onboarding #app { padding: 0 22px 40px; } .onboarding-progress { margin-top: 28px; } .onboarding-content { margin-top: 38px; } .review-content { margin-top: 38px; } .review-card { padding: 22px; } }
