@@ -1,1 +1,1 @@
-{"name":"founder-signal","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"pdfjs-dist":"^6.5.438"}}
+{"name":"founder-signal","version":"1.0.0","private":true,"scripts":{"start":"node server.js","build":"node build.cjs"},"dependencies":{"pdfjs-dist":"^6.5.438"}}
